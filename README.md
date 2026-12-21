@@ -7,60 +7,60 @@
   <a href="https://www.linkedin.com/in/achal-bhujbal-00683920a/"><img src="https://img.shields.io/badge/Connect%20on%20LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" /></a>
 </p>
 
-## Beyond the test script
+## About me
 
-I'm a QA Automation Engineer at Capgemini working in the BFSI domain. I build automation that verifies **business outcomes across the UI, API and database**, not just whether a page loads. I’m interested in SDET roles where framework design, test reliability and continuous delivery overlap.
+I'm a QA Automation Engineer at Capgemini with experience in banking applications. I enjoy building test automation frameworks, testing APIs and databases, and using CI/CD and AI tools to improve software quality.
 
-## Featured engineering project
+## Featured project
 
-### CommerceIQ · AI-assisted e-commerce quality engineering
+### CommerceIQ · E-commerce Automation Framework
 
-> A self-contained, reproducible automation sandbox built with Java 17, Selenium 4, Cucumber BDD, TestNG and an isolated H2 database. No dependency on public demo stores, real payments or production data.
+> A complete automation framework built with Java, Selenium, Cucumber BDD and TestNG. It includes its own demo e-commerce application and database for testing.
 
-**[Explore the source code →](https://github.com/Achal1218/CommerceIQ_selenium_Framework)**  |  [Architecture & documentation](https://github.com/Achal1218/CommerceIQ_selenium_Framework/tree/main/docs)  |  [CI workflows](https://github.com/Achal1218/CommerceIQ_selenium_Framework/tree/main/.github/workflows)
+**[View project →](https://github.com/Achal1218/CommerceIQ_selenium_Framework)** | [Documentation](https://github.com/Achal1218/CommerceIQ_selenium_Framework/tree/main/docs) | [CI/CD workflows](https://github.com/Achal1218/CommerceIQ_selenium_Framework/tree/main/.github/workflows)
 
 <table>
   <tr>
-    <td width="50%" valign="top"><strong>🔗 Cross-layer validation</strong><br/>One checkout, three independent checks: the Selenium UI, REST Assured order response and persisted SQL order/line items.</td>
-    <td width="50%" valign="top"><strong>🧪 Reliability by design</strong><br/>Scenario-scoped fixtures, isolated browser sessions, parallel BDD execution and reusable page objects.</td>
+    <td width="50%" valign="top"><strong>🔗 UI, API &amp; Database Testing</strong><br/>Test checkout in the browser, verify the order through an API and confirm it in the database.</td>
+    <td width="50%" valign="top"><strong>🧪 Framework Design</strong><br/>Reusable page objects, BDD scenarios, separate browser sessions and parallel test execution.</td>
   </tr>
   <tr>
-    <td width="50%" valign="top"><strong>🛡️ Concurrency &amp; contracts</strong><br/>Duplicate-request idempotency, changed-payload conflicts, negative paths and latency budgets.</td>
-    <td width="50%" valign="top"><strong>🔍 Actionable failure evidence</strong><br/>Allure reporting, failure screenshots and opt-in AI triage with deterministic fallback; no automatic assertion changes.</td>
+    <td width="50%" valign="top"><strong>🛡️ Advanced Test Scenarios</strong><br/>Check duplicate order requests, invalid inputs, API responses and performance limits.</td>
+    <td width="50%" valign="top"><strong>🔍 AI-Assisted Failure Analysis</strong><br/>Use screenshots, Allure reports and optional AI suggestions to understand why tests failed.</td>
   </tr>
 </table>
 
-### One transaction. Three layers of evidence.
+### How the checkout test works
 
 ```mermaid
 flowchart LR
-    A[Checkout via UI] --> B[Order ID]
-    B --> C[REST API validation]
-    B --> D[SQL validation]
-    C --> E{Consistent outcome?}
+    A[Checkout in browser] --> B[Get order ID]
+    B --> C[Check API]
+    B --> D[Check database]
+    C --> E{All checks match?}
     D --> E
-    E -->|Yes| F[Pass]
-    E -->|No| G[Fail with evidence]
+    E -->|Yes| F[Test passes]
+    E -->|No| G[Test fails]
 ```
 
-### Try the framework
+### Run the project
 
-Clone [CommerceIQ](https://github.com/Achal1218/CommerceIQ_selenium_Framework) and use its documented Maven commands with JDK 17+ and Maven installed:
+Clone the [CommerceIQ repository](https://github.com/Achal1218/CommerceIQ_selenium_Framework). Install Java 17+ and Maven, then run:
 
 ```bash
 mvn clean test -Papi
 mvn clean test -Pbdd -Dcucumber.filter.tags="@smoke and not @demo"
 ```
 
-[Inspect the Maven configuration](https://github.com/Achal1218/CommerceIQ_selenium_Framework/blob/main/pom.xml) · [Review the Jenkins pipeline](https://github.com/Achal1218/CommerceIQ_selenium_Framework/blob/main/Jenkinsfile) · [Explore the test source](https://github.com/Achal1218/CommerceIQ_selenium_Framework/tree/main/src)
+[View Maven configuration](https://github.com/Achal1218/CommerceIQ_selenium_Framework/blob/main/pom.xml) · [View Jenkins pipeline](https://github.com/Achal1218/CommerceIQ_selenium_Framework/blob/main/Jenkinsfile) · [View test code](https://github.com/Achal1218/CommerceIQ_selenium_Framework/tree/main/src)
 
-## Engineering toolkit
+## My technical skills
 
-| Browser &amp; framework | API &amp; data | Delivery &amp; diagnostics |
+| Test automation | API &amp; database | DevOps &amp; tools |
 | :--- | :--- | :--- |
 | Java · Selenium · TestNG | REST Assured · Postman | Jenkins · Maven · GitHub Actions |
-| Cucumber · Gherkin · POM | SQL · MySQL · JSON Schema | Docker · Allure · JMeter |
-| Playwright · TypeScript | Contract &amp; backend testing | Git · Jira · GitHub Copilot |
+| Cucumber · BDD · POM | SQL · MySQL · JSON Schema | Docker · Allure · JMeter |
+| Playwright · TypeScript | API &amp; backend testing | Git · Jira · GitHub Copilot |
 
 <p align="center">
   <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square" alt="Java" />
@@ -73,12 +73,12 @@ mvn clean test -Pbdd -Dcucumber.filter.tags="@smoke and not @demo"
   <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
 </p>
 
-## What I'm exploring next
+## What I'm learning
 
-- Modern Playwright automation, network mocking and resilient test execution.
-- AI-assisted failure diagnosis that supports, rather than replaces, engineering judgment.
-- Faster feedback through API contract checks, CI quality gates and trustworthy regression suites.
+- Advanced Playwright automation, network mocking and parallel testing.
+- Using AI tools to help analyze test failures.
+- Improving test reliability and CI/CD automation.
 
 ---
 
-<p align="center"><strong>Interested in my approach to test architecture?</strong><br/> <a href="https://www.linkedin.com/in/achal-bhujbal-00683920a/">Let's connect on LinkedIn</a> · <a href="https://github.com/Achal1218?tab=repositories">Browse my repositories</a></p>
+<p align="center"><strong>Let's connect!</strong><br/> <a href="https://www.linkedin.com/in/achal-bhujbal-00683920a/">LinkedIn</a> · <a href="https://github.com/Achal1218?tab=repositories">My GitHub repositories</a></p>
